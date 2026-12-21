@@ -37,3 +37,4 @@
 - [Reference Paper (ACM)](https://dl.acm.org/doi/10.1145/3639477.3639726)
 - [Game Research Database](https://docs.google.com/spreadsheets/d/1uDJe7bV9aU-6j_LZWZlii9sd-A37Jt7QXnyLJcq4Rho/edit?gid=156070602#gid=156070602)
 - [Paper Summary (Google Doc)](https://docs.google.com/document/d/1jBTkzgAtKn9syiWZhtb-4-ObwPlxND1BPyWDqGgLLTY/edit?usp=sharing)
+- [CADEX Test Projects](https://github.com/samiakrj/CADEX-Test-Projects)
